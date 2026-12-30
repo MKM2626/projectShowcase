@@ -23,7 +23,8 @@ export default defineConfig({
 				base: process.argv.includes('dev') ? '' : (process.env.BASE_PATH as `/${string}` | undefined),
 
 			} 
-		})
+		}), 
+		
 	],
 	test: {
 		expect: { requireAssertions: true },
